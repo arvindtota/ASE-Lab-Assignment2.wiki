@@ -33,14 +33,39 @@ A person can create a username and password using the registration page.
 
 ### 3) Registration page error:
 The screenshot shows the registration page error as the email entered does not follow the standard email format.
-Ex:abc@xyz.com
+Ex: abc@xyz.com
 
 ![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Register%20error.png)
 
-### 4) Main page screenshot:
+### 4) Home page screenshot:
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Home%20page%20html.png)
+
+
+### 5) Main page screenshot:
 The main page shows the image, audio and video elements using HTML 5.
 
 ![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Mainpagehtml.png)
+
+## The following screen shots display the code quality using JS lint:
+
+### 1) Login page JS lint screenshots:
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Login%20page%20JS%20lint.png)
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Login%20page%20JS%20lint%202.png)
+
+### 2) Registration page JS lint screenshots:
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Register%20page%20JS%20lint.png)
+
+### 3) Home page JS lint screenshot:
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Home%20page%20JS%20lint.png)
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment2/blob/master/Documentation/Home%20page%20JS%20lint%202.png)
+
+
 
 Thank you for visiting my wiki page.
 
